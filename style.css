@@ -1,0 +1,727 @@
+/* styles.css - paste into CodePen CSS panel or link as file */
+/* Typography & reset */
+:root{
+  --accent:#0b4f87;
+  --accent-dark:#09203f;
+  --muted:#6b7686;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:12px;
+  --gap:18px;
+  --container:1200px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter,system-ui,Arial,Helvetica,sans-serif;
+  color:#12212b;
+  background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.45;
+  font-size:16px;
+}
+
+/* simple container */
+.container{max-width:var(--container);margin:0 auto;padding:0 20px}
+
+/* Header */
+.site-header{background:#fff;box-shadow:0 1px 0 rgba(12,21,30,0.04);position:sticky;top:0;z-index:50}
+.header-inner{display:flex;align-items:center;gap:12px;justify-content:space-between;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--accent-dark)}
+.brand svg{border-radius:6px}
+.brand-name{font-weight:700}
+.main-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:18px;align-items:center}
+.main-nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.header-cta{display:flex;align-items:center;gap:12px}
+.btn{display:inline-block;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:700;cursor:pointer}
+.btn-primary{background:var(--accent);color:#fff;border:1px solid rgba(0,0,0,0.02)}
+.btn-outline{background:transparent;border:1px solid rgba(11,79,135,0.12);color:var(--accent-dark)}
+
+/* hamburger for mobile (checkbox hack) */
+.nav-toggle{display:none}
+.hamburger{display:none;background:transparent;border:0;padding:8px;border-radius:6px;cursor:pointer}
+.hamburger span{display:block;width:18px;height:2px;background:#183149;margin:4px 0;border-radius:2px}
+
+/* HERO */
+.hero{padding:56px 0;background:linear-gradient(180deg,#0b4f87 0%, #09203f 55%);color:#fff}
+.hero-grid{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center}
+.hero h1{font-size:38px;margin:0 0 12px;line-height:1.02}
+.lead{margin:0 0 18px;color:rgba(255,255,255,0.92);max-width:58ch}
+.hero-actions{display:flex;gap:12px;margin-bottom:18px}
+.hero-stats{list-style:none;padding:0;margin:0;display:flex;gap:22px}
+.hero-stats li{font-weight:600;color:rgba(255,255,255,0.9)}
+
+/* mockups */
+.mockups{display:flex;gap:16px;justify-content:center}
+.device{box-shadow:0 12px 30px rgba(2,12,30,0.18);border-radius:14px;overflow:hidden}
+.device-tablet{width:360px;height:240px}
+.device-phone{width:160px;height:320px}
+
+/* SECTIONS */
+.section{padding:64px 0;background:transparent}
+.section h2{font-size:28px;margin:0 0 8px}
+.sub{color:var(--muted);margin-bottom:22px}
+
+/* WHY cards */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:18px}
+.card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 8px 20px rgba(11,79,135,0.06)}
+.card h3{margin:0 0 8px;font-size:18px}
+
+/* FEATURES */
+.features-grid{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center}
+.feature-list ul{list-style:disc;margin-left:1rem;color:var(--muted)}
+
+/* PRICING */
+.pricing-cards{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px}
+.pricing-card{flex:1 1 260px;background:var(--card);padding:18px;border-radius:12px;box-shadow:0 12px 30px rgba(11,79,135,0.06)}
+.pricing-card .price{font-size:20px;font-weight:800;margin:8px 0}
+.pricing-card ul{margin:12px 0 18px;color:var(--muted)}
+
+/* SIGNUP CTA */
+.signup-cta{background:linear-gradient(180deg,#f7fbff,transparent);padding:48px 0}
+.signup-card{background:var(--card);padding:24px;border-radius:12px;display:flex;gap:18px;align-items:center;justify-content:space-between;box-shadow:0 12px 30px rgba(2,12,30,0.06)}
+.signup-card p{margin:0;color:var(--muted)}
+
+/* FOOTER */
+.site-footer{background:#fff;padding:36px 0;margin-top:24px;border-top:1px solid #eef3f7}
+.footer-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.footer-links{list-style:none;padding:0;margin:0}
+.footer-links a{color:var(--muted);text-decoration:none}
+.small{font-size:13px;padding:12px 0}
+.center{text-align:center}
+.socials{display:flex;gap:8px}
+.social{display:inline-block;padding:8px 10px;border-radius:8px;background:#f1f5f8;color:var(--muted);text-decoration:none}
+
+/* Responsive */
+@media (max-width:1100px){
+  .hero-grid{grid-template-columns:1fr 320px}
+  .features-grid{grid-template-columns:1fr}
+  .pricing-cards{flex-direction:column}
+}
+
+@media (max-width:880px){
+  .header-inner{gap:8px}
+  .main-nav{position:fixed;left:0;top:64px;right:0;bottom:0;background:linear-gradient(180deg,#fff,#fff);transform:translateY(-8px);padding:28px;display:block;transition:transform .22s ease;opacity:0;pointer-events:none}
+  .main-nav ul{flex-direction:column;gap:14px}
+  .nav-toggle:checked + .main-nav{opacity:1;pointer-events:auto}
+  .hamburger{display:inline-flex}
+  .header-cta .btn-outline{display:none}
+  .hero-grid{grid-template-columns:1fr;gap:22px;padding-bottom:28px}
+  .device-tablet{width:300px;height:200px}
+  .device-phone{display:none}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .signup-card{flex-direction:column;align-items:flex-start}
+}
+
+@media (max-width:480px){
+  .cards{grid-template-columns:1fr}
+  .brand-name{display:none}
+  .hero h1{font-size:28px}
+  .main-nav{top:56px}
+}
+/* ===== GLOBAL RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Anton", sans-serif;
+    background: #ffffff;
+    color: #000;
+}
+
+/* ===== COLORS ===== */
+:root {
+    --orange: #FF6A00;
+    --burnt-orange: #C24A00;
+    --black: #000000;
+    --white: #ffffff;
+}
+
+/* ================= HEADER ================= */
+.header {
+    width: 100%;
+    background: var(--white);
+    padding: 15px 0;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+}
+
+.header-container {
+    max-width: 1300px;
+    margin: auto;
+    padding: 0 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    height: 60px;
+}
+
+.nav-links a {
+    margin: 0 15px;
+    color: var(--black);
+    text-decoration: none;
+    font-size: 17px;
+    letter-spacing: 0.5px;
+}
+
+.header-buttons .small-btn {
+    padding: 8px 14px;
+    font-size: 14px;
+}
+
+.header-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+/* ===== BUTTON STYLES ===== */
+.btn {
+    background: var(--orange);
+    color: var(--white);
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 18px;
+    transition: 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn:hover {
+    background: var(--burnt-orange);
+}
+
+.btn.outline {
+    background: transparent;
+    color: var(--black);
+    border: 2px solid var(--black);
+}
+
+.btn.primary {
+    background: var(--orange);
+}
+
+.btn.secondary {
+    background: var(--black);
+}
+
+.btn.secondary:hover {
+    background: #222;
+}
+
+/* ================= HERO SECTION ================= */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.hero-image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.hero-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(0,0,0,0.6), rgba(0,0,0,0));
+    z-index: 2;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+    max-width: 700px;
+    padding-left: 35px;
+}
+
+.tagline {
+    color: var(--orange);
+    font-size: 20px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.hero-title {
+    font-size: 70px;
+    color: var(--white);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-text {
+    color: var(--white);
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 35px;
+}
+
+/* ===== HERO BUTTONS ===== */
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+    .hero-title {
+        font-size: 48px;
+    }
+    .hero-text {
+        font-size: 18px;
+    }
+    .hero {
+        height: 70vh;
+    }
+}
+
+@media (max-width: 700px) {
+    .nav-links {
+        display: none;
+    }
+
+    .hero-content {
+        padding: 20px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 70%;
+    }
+
+    .hero-title {
+        font-size: 40px;
+    }
+}
+/* ===== GLOBAL RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Anton", sans-serif;
+    background: #ffffff;
+    color: #000;
+}
+
+/* ===== UPDATED BRAND COLORS ===== */
+:root {
+    --light-orange: #FF9D35;
+    --orange: #FF8400;
+    --deep-orange: #FF6200;
+    --burnt-soft: #FF753E;
+    --white: #FFFFFF;
+    --black: #000000;
+}
+
+/* ================= HEADER ================= */
+.header {
+    width: 100%;
+    background: var(--white);
+    padding: 15px 0;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+}
+
+.header-container {
+    max-width: 1300px;
+    margin: auto;
+    padding: 0 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    height: 60px;
+}
+
+.nav-links a {
+    margin: 0 15px;
+    color: var(--black);
+    text-decoration: none;
+    font-size: 17px;
+    letter-spacing: 0.5px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--orange);
+}
+
+.header-buttons .small-btn {
+    padding: 8px 14px;
+    font-size: 14px;
+}
+
+.header-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+/* ===== BUTTON STYLES ===== */
+.btn {
+    background: var(--deep-orange);
+    color: var(--white);
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 18px;
+    transition: 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn:hover {
+    background: var(--orange);
+}
+
+.btn.outline {
+    background: transparent;
+    color: var(--black);
+    border: 2px solid var(--black);
+}
+
+.btn.primary {
+    background: var(--deep-orange);
+}
+
+.btn.primary:hover {
+    background: var(--orange);
+}
+
+.btn.secondary {
+    background: var(--black);
+}
+
+.btn.secondary:hover {
+    background: #222;
+}
+
+/* ================= HERO SECTION ================= */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.hero-image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+/* Modern gradient overlay with brand colors */
+.hero-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        to right,
+        rgba(0,0,0,0.75),
+        rgba(255,132,0,0.15)
+    );
+    z-index: 2;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+    max-width: 700px;
+    padding-left: 35px;
+}
+
+/* Highlight tagline with your light orange */
+.tagline {
+    color: var(--light-orange);
+    font-size: 20px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.hero-title {
+    font-size: 70px;
+    color: var(--white);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-text {
+    color: var(--white);
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 35px;
+}
+
+/* ===== HERO BUTTONS ===== */
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 900px) {
+    .hero-title {
+        font-size: 48px;
+    }
+    .hero-text {
+        font-size: 18px;
+    }
+    .hero {
+        height: 70vh;
+    }
+}
+
+@media (max-width: 700px) {
+    .nav-links {
+        display: none;
+    }
+
+    .hero-content {
+        padding: 20px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 70%;
+    }
+
+    .hero-title {
+        font-size: 40px;
+    }
+}
+/* ================= SECTION 3: WHY CHOOSE NEXT PLAY TALENT ================= */
+
+.why-section {
+    width: 100%;
+    background: linear-gradient(
+        135deg,
+        var(--light-orange),
+        var(--burnt-soft)
+    );
+    padding: 80px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.why-container {
+    max-width: 1300px;
+    margin: auto;
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+/* ===== IMAGE ===== */
+.why-image-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.why-image {
+    width: 80%;
+    max-width: 380px;
+    filter: drop-shadow(0px 4px 10px rgba(0,0,0,0.3));
+}
+
+/* ===== TEXT CONTENT ===== */
+.why-content {
+    flex: 1.2;
+    color: var(--white);
+}
+
+.why-title {
+    font-size: 48px;
+    margin-bottom: 18px;
+    color: var(--white);
+    line-height: 1.1;
+}
+
+.why-title span {
+    color: var(--deep-orange);
+}
+
+.why-text {
+    font-size: 20px;
+    margin-bottom: 25px;
+    max-width: 550px;
+    line-height: 1.4;
+}
+
+/* ===== LIST ===== */
+.why-list {
+    list-style: none;
+    margin-bottom: 35px;
+}
+
+.why-list li {
+    font-size: 20px;
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.why-list i {
+    color: var(--white);
+    background: var(--deep-orange);
+    padding: 8px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* ===== BUTTON ===== */
+.why-btn {
+    font-size: 20px;
+    padding: 14px 28px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    .why-title {
+        font-size: 38px;
+    }
+    .why-text {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 700px) {
+    .why-container {
+        text-align: center;
+    }
+
+    .why-image {
+        width: 65%;
+    }
+
+    .why-list li {
+        justify-content: center;
+    }
+
+    .why-btn {
+        width: 80%;
+        display: block;
+        margin: 20px auto 0 auto;
+    }
+}/* ================= SECTION 4: ATHLETE TOOLS ================= */
+
+.tools-section {
+    width: 100%;
+    background: #FFFFFF;
+    padding: 90px 0;
+}
+
+.tools-container {
+    max-width: 1300px;
+    margin: auto;
+    padding: 0 30px;
+    text-align: center;
+}
+
+.tools-title {
+    font-size: 48px;
+    color: var(--black);
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.tools-title span {
+    color: var(--deep-orange);
+}
+
+.tools-subtitle {
+    font-size: 20px;
+    max-width: 700px;
+    margin: 0 auto 60px auto;
+    color: #333;
+}
+
+/* ===== GRID ===== */
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 35px;
+}
+
+/* ===== CARDS ===== */
+.tool-card {
+    background: var(--white);
+    border-radius: 14px;
+    padding: 35px 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    border-top: 6px solid var(--deep-orange);
+    transition: 0.3s;
+}
+
+.tool-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 22px rgba(0,0,0,0.15);
+    border-color: var(--orange);
+}
+
+.tool-card i {
+    font-size: 40px;
+    color: var(--deep-orange);
+    margin-bottom: 20px;
+}
+
+.tool-card h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+    color: var(--black);
+}
+
+.tool-card p {
+    font-size: 16px;
+    color: #444;
+    line-height: 1.5;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 700px) {
+    .tools-title {
+        font-size: 36px;
+    }
+    .tools-subtitle {
+        font-size: 18px;
+    }
+}

@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Next Play Talent — Recruiting dreams, empowering champs</title>
+
+  <!-- Google Font (works in CodePen) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <!-- Paste the CSS from styles.css into CodePen's CSS panel or put a <link> to styles.css -->
+  <link rel="stylesheet" href="styles.css">
+
+  <meta name="description" content="Next Play Talent — college recruiting platform for high school athletes, coaches and college athletes. Post video, stats, message coaches, buy merch.">
+</head>
+<body>
+  <!-- SITE HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <!-- Replace with your logo image -->
+        <svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <rect width="24" height="24" rx="5" fill="#09203f"/>
+          <text x="50%" y="55%" font-size="12" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif">NPT</text>
+        </svg>
+        <span class="brand-name">Next Play Talent</span>
+      </a>
+
+      <input id="nav-toggle" type="checkbox" class="nav-toggle" />
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#why">Why Next Play</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-cta">
+        <!-- Subdomain links — set up DNS to point appropriately -->
+        <a class="btn btn-outline" href="https://highschool.nextplaytalent.com">High School Portal</a>
+        <a class="btn btn-primary" href="https://coaches.nextplaytalent.com">College Recruiters</a>
+        <button class="hamburger" aria-controls="nav-toggle" onclick="document.getElementById('nav-toggle').checked = !document.getElementById('nav-toggle').checked">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1>Recruiting dreams, empowering champs.</h1>
+        <p class="lead">Next Play Talent connects high school athletes, college coaches, and current student-athletes — share video highlights, post stats & academics, message coaches, and shop official merch.</p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#signup">Get Recruited — Sign Up $50</a>
+          <a class="btn btn-outline" href="#features">See Features</a>
+        </div>
+
+        <ul class="hero-stats">
+          <li><strong>3k+</strong> colleges & teams</li>
+          <li><strong>$50</strong> one-time sign-up (athletes)</li>
+          <li><strong>Video & Messaging</strong> built-in</li>
+        </ul>
+      </div>
+
+      <div class="hero-art">
+        <!-- Phone / dashboard mockup: replace with screenshots -->
+        <div class="mockups">
+          <div class="device device-tablet">
+            <!-- simple SVG mock -->
+            <svg viewBox="0 0 360 240" preserveAspectRatio="xMidYMid slice" role="img">
+              <rect width="100%" height="100%" rx="12" fill="#fff" stroke="#e6e9ee"></rect>
+              <text x="50%" y="50%" text-anchor="middle" fill="#7b8aa1" font-family="Inter, sans-serif" font-size="16">Athlete Dashboard Preview</text>
+            </svg>
+          </div>
+          <div class="device device-phone">
+            <svg viewBox="0 0 160 320" preserveAspectRatio="xMidYMid slice" role="img">
+              <rect width="100%" height="100%" rx="18" fill="#09203f" />
+              <text x="50%" y="50%" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="11">Profile • Videos • Stats</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section id="why" class="section why">
+    <div class="container">
+      <h2>Why Next Play Talent?</h2>
+      <p class="sub">Everything a student-athlete needs to get noticed — and everything a coach needs to recruit the right player.</p>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Build your profile</h3>
+          <p>Post verified GPA, SAT/ACT scores and season stats. Share highlight reels and full game footage.</p>
+        </article>
+
+        <article class="card">
+          <h3>Direct Messaging</h3>
+          <p>Secure messaging between athletes and college coaches. Audit logs and coach verification available.</p>
+        </article>
+
+        <article class="card">
+          <h3>College Athlete Stories</h3>
+          <p>Current college athletes post video diaries about life at their school — recruit confidently.</p>
+        </article>
+
+        <article class="card">
+          <h3>Merch & Stores</h3>
+          <p>Colleges can sell official merch through dedicated store pages managed in their portal.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="section features">
+    <div class="container features-grid">
+      <div class="feature-media">
+        <!-- replace with screenshot of portal -->
+        <svg viewBox="0 0 560 320" preserveAspectRatio="xMidYMid slice">
+          <rect width="100%" height="100%" rx="8" fill="#f3f6fb"></rect>
+          <text x="50%" y="50%" text-anchor="middle" fill="#7b8aa1" font-size="18">Portal Screenshots</text>
+        </svg>
+      </div>
+
+      <div class="feature-list">
+        <h2>Platform features</h2>
+        <ul>
+          <li><strong>Profile Builder</strong> — Academic & athletic metrics, video highlights, awards.</li>
+          <li><strong>Video Uploads</strong> — Host on your preferred CDN (we provide API hooks for Vimeo, Mux, AWS).</li>
+          <li><strong>Coach Tools</strong> — Save players, message, schedule invites and view analytics.</li>
+          <li><strong>Merch Store</strong> — Each college gets a storefront with payment integration.</li>
+          <li><strong>Secure Payments</strong> — One-time $50 athlete registration (PCI compliant recommended for live).</li>
+          <li><strong>Analytics</strong> — Views, coach engagement, application conversions.</li>
+        </ul>
+
+        <div class="feature-cta">
+          <a class="btn btn-primary" href="#signup">Create Athlete Profile</a>
+          <a class="btn btn-outline" href="#contact">Contact Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" class="section pricing">
+    <div class="container">
+      <h2>Pricing</h2>
+      <div class="pricing-cards">
+        <div class="pricing-card">
+          <h3>High School Athlete</h3>
+          <p class="price">$50 <span class="muted">one-time</span></p>
+          <ul>
+            <li>Create profile & upload videos</li>
+            <li>Post stats, GPA, SAT/ACT</li>
+            <li>Message coaches</li>
+          </ul>
+          <a class="btn btn-primary" href="#signup">Sign Up — $50</a>
+        </div>
+
+        <div class="pricing-card">
+          <h3>College Recruiter</h3>
+          <p class="price">Contact us</p>
+          <ul>
+            <li>Recruiting tools & search</li>
+            <li>Coach dashboard & analytics</li>
+            <li>Team merch store</li>
+          </ul>
+          <a class="btn btn-outline" href="#contact">Request Demo</a>
+        </div>
+
+        <div class="pricing-card">
+          <h3>Current College Athlete</h3>
+          <p class="price">Free</p>
+          <ul>
+            <li>Post “Day in the Life” videos</li>
+            <li>Mentor prospects</li>
+            <li>Share campus content</li>
+          </ul>
+          <a class="btn btn-outline" href="#contact">Join as Contributor</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIGNUP CTA -->
+  <section id="signup" class="section signup-cta">
+    <div class="container">
+      <div class="signup-card">
+        <h3>Create your athlete profile</h3>
+        <p>One-time $50 registration for verified high school athletes. Add academic and athletic credentials to your profile to get discovered.</p>
+        <!-- Note: Replace the anchor with your actual payment & registration flow URL -->
+        <a class="btn btn-primary" href="/register?plan=athlete">Sign Up & Pay $50</a>
+        <small class="muted">We recommend integrating Stripe Checkout or another PCI-compliant provider for live payments.</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Next Play Talent</strong>
+        <p>Recruiting dreams, empowering champs.<br/>© <span id="year"></span> Next Play Talent — All rights reserved.</p>
+      </div>
+
+      <div>
+        <h4>Portals / Domains</h4>
+        <ul class="footer-links">
+          <li><a href="https://highschool.nextplaytalent.com">High School Portal</a></li>
+          <li><a href="https://coaches.nextplaytalent.com">College Recruiters Portal</a></li>
+          <li><a href="https://college.nextplaytalent.com">College Athletes Portal</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Developers</h4>
+        <ul class="footer-links">
+          <li><a href="#features">Developer Integration Guide</a></li>
+          <li><a href="#contact">Contact Sales</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Follow</h4>
+        <div class="socials">
+          <a aria-label="Twitter" href="#" class="social">T</a>
+          <a aria-label="Instagram" href="#" class="social">IG</a>
+          <a aria-label="Facebook" href="#" class="social">F</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container small muted center">Terms • Privacy • Contact</div>
+  </footer>
+
+  <script>
+    // small JS for year and minor nav behavior
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // close mobile menu on link click
+    document.querySelectorAll('.main-nav a').forEach(a=>{
+      a.addEventListener('click',()=> document.getElementById('nav-toggle').checked = false);
+    });
+  </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Next Play Talent</title>
+
+    <!-- Google Athletic-Style Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Link to CSS -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-area">
+                <img src="https://i.ibb.co/234gRGqj/logo.jpg" alt="Next Play Talent Logo" class="logo">
+            </div>
+
+            <nav class="nav-links">
+                <a href="#">About</a>
+                <a href="#">How It Works</a>
+                <a href="#">Support</a>
+            </nav>
+
+            <div class="header-buttons">
+                <a class="btn small-btn" href="#"><i class="fa-solid fa-user"></i> Athlete Login</a>
+                <a class="btn small-btn outline" href="#"><i class="fa-solid fa-user-shield"></i> Coach Login</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <h4 class="tagline">RECREATING CHAMPS, EMPOWERING DREAMS.</h4>
+
+            <h1 class="hero-title">NEXT PLAY TALENT</h1>
+
+            <p class="hero-text">
+                Connecting high school athletes with college coaches nationwide through verified 
+                recruiting tools, digital profiles, and real opportunities.
+            </p>
+
+            <div class="hero-buttons">
+                <a class="btn primary" href="#"><i class="fa-solid fa-user-plus"></i> Create Athlete Account</a>
+                <a class="btn secondary" href="#"><i class="fa-solid fa-right-to-bracket"></i> Athlete Login</a>
+            </div>
+        </div>
+
+        <img class="hero-image" src="https://i.ibb.co/4wCYMpv4/image.png" alt="Athletes training">
+    </section>
+
+</body>
+</html>
+<!-- ================= SECTION 3: WHY CHOOSE NEXT PLAY TALENT ================= -->
+<section class="why-section">
+    <div class="why-container">
+        
+        <div class="why-image-wrapper">
+            <img src="https://i.ibb.co/gZKzQkyD" alt="Next Play Talent Logo" class="why-image">
+        </div>
+
+        <div class="why-content">
+            <h2 class="why-title">Why Choose <span>Next Play Talent?</span></h2>
+
+            <p class="why-text">
+                We bridge the gap between high-school athletes and college recruiters through
+                verified profiles, real exposure, and a platform designed for growth. 
+                Our system empowers athletes to take control of their recruiting journey — 
+                with tools trusted by coaches nationwide.
+            </p>
+
+            <ul class="why-list">
+                <li><i class="fa-solid fa-check"></i> Verified athlete profiles and stats</li>
+                <li><i class="fa-solid fa-check"></i> Direct messaging with recruiters</li>
+                <li><i class="fa-solid fa-check"></i> One-time athlete membership fee</li>
+                <li><i class="fa-solid fa-check"></i> Exclusive college athlete insights</li>
+            </ul>
+
+            <a class="btn primary why-btn" href="#">
+                Start Your Recruiting Journey
+            </a>
+        </div>
+
+    </div>
+</section>
+<!-- ================= SECTION 4: ATHLETE TOOLS ================= -->
+<section class="tools-section">
+    <div class="tools-container">
+
+        <h2 class="tools-title">
+            Powerful Tools Built for <span>Athletes</span>
+        </h2>
+
+        <p class="tools-subtitle">
+            Equip yourself with everything you need to stand out, get noticed, and take control of your recruiting journey.
+        </p>
+
+        <div class="tools-grid">
+
+            <div class="tool-card">
+                <i class="fa-solid fa-chart-line"></i>
+                <h3>Game Stat Tracking</h3>
+                <p>Record your performance, monitor growth, and showcase verified stats to recruiters nationwide.</p>
+            </div>
+
+            <div class="tool-card">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <h3>Academic Profile</h3>
+                <p>Display your GPA, SAT/ACT scores, coursework, and academic achievements on your profile.</p>
+            </div>
+
+            <div class="tool-card">
+                <i class="fa-solid fa-video"></i>
+                <h3>Highlight Videos</h3>
+                <p>Upload game clips, training sessions, and personal updates for coaches to discover.</p>
+            </div>
+
+            <div class="tool-card">
+                <i class="fa-solid fa-comments"></i>
+                <h3>Direct Messaging</h3>
+                <p>Communicate with college coaches and programs directly on the platform.</p>
+            </div>
+
+            <div class="tool-card">
+                <i class="fa-solid fa-user"></i>
+                <h3>Recruiting Profile</h3>
+                <p>A professional athlete page with visuals, stats, achievements, and personalized information.</p>
+            </div>
+
+            <div class="tool-card">
+                <i class="fa-solid fa-fire"></i>
+                <h3>Performance Insights</h3>
+                <p>Get analytics that highlight strengths, progress, and areas to sharpen your game.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<span class="brand-name">Next Play Talent</span>
